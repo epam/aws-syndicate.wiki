@@ -39,4 +39,4 @@
 
 ### 7. Basic Deployment Flow 
 
-### Version history
+### 8. Version history
