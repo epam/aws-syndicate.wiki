@@ -38,18 +38,3 @@
 7 Basic Deployment Flow 
 
 Version history
-***
-
-***
-
-***
-
-***
-
-***
-
-***
-
-***
-
-***
