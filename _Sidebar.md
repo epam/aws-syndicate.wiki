@@ -1,6 +1,6 @@
-**Overview**
+**[Overview](https://github.com/epam/aws-syndicate/wiki/Overview)**
 
-**Quick start**
+**[Quick start](https://github.com/epam/aws-syndicate/wiki/Quick-start)**
 
 **Lambda Requirements for Automatic Articfacts Build**
 
