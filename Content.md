@@ -1,6 +1,5 @@
-## Content 
-1. Overview 
-2. Quick start
+# 1. Overview 
+# 2. Quick start
 2.1 Pre-Requisites
 2.2 Installing the Framework
 2.3 Deployment Configuration File (sdct.conf)
@@ -9,10 +8,11 @@
 2.3.3 Configuration Example
 2.4 Syndicate Operation Files 
 
-3 Lambda Requirements for Automatic Articfacts Build 
+# 3 Lambda Requirements for Automatic Articfacts Build 
 3.1 Python Lambdas
 3.2 Java Lambdas
-4 Resources Meta Descriptions
+
+# 4 Resources Meta Descriptions
 4.1 Lambda 
 4.2 Dynamo DB table
 4.3 Dynamo DB stream
@@ -31,10 +31,10 @@
 4.17 Elastic Beanstalk
 4.18 EC2 Instance
 
-5 Using Aliases 
+# 5 Using Aliases 
 5.1 Static Aliases
 5.2 Dynamic Aliases 
 6 Available Framework Commands
 7 Basic Deployment Flow 
 
-Version history
+# Version history
