@@ -1,5 +1,3 @@
-## 1 Overview
-
 AWS-Syndicate (further - Syndicate) is an Amazon Web Services deployment framework written in Python,
 which allows to easily deploy serverless applications to using resource descriptions. The framework allows
 to work with applications that engage the following AWS services:
