@@ -6,11 +6,11 @@
 
 2.3 Deployment Configuration File (sdct.conf)
 
-    2.3.1 Parameters List
+  2.3.1 Parameters List
 
-    2.3.2 Access Setting
+  2.3.2 Access Setting
 
-    2.3.3 Configuration Example
+  2.3.3 Configuration Example
 
 2.4 Syndicate Operation Files 
 
