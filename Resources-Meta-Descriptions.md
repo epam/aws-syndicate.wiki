@@ -2,120 +2,120 @@
 
 **“resource_type”: “lambda”**
 
-{
-"version": "lambda_version", * Lambda version. Is used at artifact
-build. Required for Python
-"name": "lambda_name", * Lambda name. Required for Python
-"lambda_path": "" * The relative path to the Lambda handler
-within the Python project. Required for
-Python
-"func_name": "lambda_handler", * Function handler name. Required.
-"resource_type": "lambda", - Resource type.
-"iam_arn_role": "role_name", * Role name. Required
-"runtime": "nodejs|nodejs4.3| * Lambda executive environment. Required.
-nodejs6.10|nodejs8.10|java8|
-python2.7|python3.6|
-dotnetcore1.0|dotnetcore2.0|
-dotnetcore2.1|nodejs4.3-edge|
-go1.x",
-"memory": 128, * Lambda memory. Required.
-"timeout": 300, * The function execution time at which
-Lambda should terminate the function.
-Required.
-"deployment_package": * Artifact name. Required for Java.
-"package_name.jar",
-"concurrent_executions": 1, - Maximum lambda quantity per unit time.
-"dependencies": [ - Lambda dependencies.
+`{`
+`"version": "lambda_version", * Lambda version. Is used at artifact`
+`build. Required for Python`
+`"name": "lambda_name", * Lambda name. Required for Python`
+`"lambda_path": "" * The relative path to the Lambda handler`
+`within the Python project. Required for`
+`Python`
+`"func_name": "lambda_handler", * Function handler name. Required.`
+`"resource_type": "lambda", - Resource type.`
+`"iam_arn_role": "role_name", * Role name. Required`
+`"runtime": "nodejs|nodejs4.3| * Lambda executive environment. Required.`
+`nodejs6.10|nodejs8.10|java8|`
+`python2.7|python3.6|`
+`dotnetcore1.0|dotnetcore2.0|`
+`dotnetcore2.1|nodejs4.3-edge|`
+`go1.x",`
+`"memory": 128, * Lambda memory. Required.`
+`"timeout": 300, * The function execution time at which`
+`Lambda should terminate the function.`
+`Required.`
+`"deployment_package": * Artifact name. Required for Java.`
+`"package_name.jar",`
+`"concurrent_executions": 1, - Maximum lambda quantity per unit time.`
+`"dependencies": [ - Lambda dependencies.`
 
-{
-"resource_name": "table_name",
-"resource_type": "dynamodb_table"
-},
-{
-"resource_name": "bucket_name",
-"resource_type": "s3_bucket"
-},
-{
-
-
-"resource_name": "rule_name",
-"resource_type": "cloudwatch_rule"
-},
-{
-"resource_name": "topic_name",
-"resource_type": "sns_topic"
-},
-{
-"resource_name": "stream_name",
-"resource_type": "kinesis_stream"
-}
-...
-],
-"event_sources": [ - Lambda subscriptions.
-{
-"target_table": "table_name", - The name of the table name, to which
-the Lambda is subscribed
-"resource_type": - Resource type.
-"dynamodb_trigger",
-"batch_size": 1 - Entry quantity, processed during one
-Lambda call.
-},
-{
-"target_rule": "rule_name", - CloudWatch rule name.
-"resource_type":
-"cloudwatch_rule_trigger" - Resource type.
-},
-{
-"target_bucket": "bucket_name", - S3 bucket name.
-"resource_type": "s3_trigger", - Resource type.
-"s3_events": - The list of the events, to which
-the Lambda listens.
-["s3:ReducedRedundancyLostObject'|
-s3:ObjectCreated:*|
-s3:ObjectCreated:Put|
-s3:ObjectCreated:Post|
-s3:ObjectCreated:Copy|
-s3:ObjectCreated:CompleteMultipartUpload|
-s3:ObjectRemoved:*|
-s3:ObjectRemoved:Delete|
-s3:ObjectRemoved:DeleteMarkerCreated"]
-},
-{
-"target_topic": "topic_name", - The name of the SNS topic to which
-the Lambda is subscribed
-"resource_type": - Resource type.
+`{`
+`"resource_name": "table_name",`
+`"resource_type": "dynamodb_table"`
+`},`
+`{`
+`"resource_name": "bucket_name",`
+`"resource_type": "s3_bucket"`
+`},`
+`{`
 
 
-"sns_topic_trigger",
-"region": /"all"/"region_name"/ - The name of the region in which the
-topic is deployed.
-["region_name1", ..]
-},
-{
-"resource_type" : - Resource type.
-"kinesis_trigger",
-"target_stream" : - Kinesis stream name.
-"stream_name",
-"batch_size" : 100, - The quantity of the entries processed
-in one Lambda call.
-"starting_position" : "LATEST" - The position at which the entry
-(allowed: TRIM_HORIZON, processing starts.
-AT_TIMESTAMP, LATEST)
-},
-{
-"resource_type" : "sqs_trigger", - Resource type.
-"target_queue" : "queue_name", - SQS queue name.
-"batch_size" : 100, - The quantity of entries, processed
-during one Lambda call
-}
+`"resource_name": "rule_name",`
+`"resource_type": "cloudwatch_rule"`
+`},`
+`{`
+`"resource_name": "topic_name",`
+`"resource_type": "sns_topic"`
+`},`
+`{`
+`"resource_name": "stream_name",`
+`"resource_type": "kinesis_stream"`
+`}`
+`...`
+`],`
+`"event_sources": [ - Lambda subscriptions.`
+`{`
+`"target_table": "table_name", - The name of the table name, to which`
+`the Lambda is subscribed`
+`"resource_type": - Resource type.`
+`"dynamodb_trigger",`
+`"batch_size": 1 - Entry quantity, processed during one`
+`Lambda call.`
+`},`
+`{`
+`"target_rule": "rule_name", - CloudWatch rule name.`
+`"resource_type":`
+`"cloudwatch_rule_trigger" - Resource type.`
+`},`
+`{`
+`"target_bucket": "bucket_name", - S3 bucket name.`
+`"resource_type": "s3_trigger", - Resource type.`
+`"s3_events": - The list of the events, to which`
+`the Lambda listens.`
+`["s3:ReducedRedundancyLostObject'|`
+`s3:ObjectCreated:*|`
+`s3:ObjectCreated:Put|`
+`s3:ObjectCreated:Post|`
+`s3:ObjectCreated:Copy|`
+`s3:ObjectCreated:CompleteMultipartUpload|`
+`s3:ObjectRemoved:*|`
+`s3:ObjectRemoved:Delete|`
+`s3:ObjectRemoved:DeleteMarkerCreated"]`
+`},`
+`{`
+`"target_topic": "topic_name", - The name of the SNS topic to which`
+`the Lambda is subscribed`
+`"resource_type": - Resource type.`
 
-...
-],
-"env_variables": { - Environment variables (key-value
-mapping).
-"var_name": "var_value"
-}
-}
+
+`"sns_topic_trigger",`
+`"region": /"all"/"region_name"/ - The name of the region in which the`
+`topic is deployed.`
+`["region_name1", ..]`
+`},`
+`{`
+`"resource_type" : - Resource type.`
+`"kinesis_trigger",`
+`"target_stream" : - Kinesis stream name.`
+`"stream_name",`
+`"batch_size" : 100, - The quantity of the entries processed`
+`in one Lambda call.`
+`"starting_position" : "LATEST" - The position at which the entry`
+`(allowed: TRIM_HORIZON, processing starts.`
+`AT_TIMESTAMP, LATEST)`
+`},`
+`{`
+`"resource_type" : "sqs_trigger", - Resource type.`
+`"target_queue" : "queue_name", - SQS queue name.`
+`"batch_size" : 100, - The quantity of entries, processed`
+`during one Lambda call`
+`}`
+
+`...`
+`],`
+`"env_variables": { - Environment variables (key-value`
+`mapping).`
+`"var_name": "var_value"`
+`}`
+`}`
 
 Here we have Lambda description with event sources. The trigger field is "target_...".
 
