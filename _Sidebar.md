@@ -1,17 +1,17 @@
-**[Home](https://github.com/epam/aws-syndicate/wiki/home)**
+**0. [Home](https://github.com/epam/aws-syndicate/wiki/home)**
 
-**[Overview](https://github.com/epam/aws-syndicate/wiki/Overview)**
+**1. [Overview](https://github.com/epam/aws-syndicate/wiki/Overview)**
 
-**[Quick start](https://github.com/epam/aws-syndicate/wiki/Quick-start)**
+**2. [Quick start](https://github.com/epam/aws-syndicate/wiki/Quick-start)**
 
-**Lambda Requirements for Automatic Articfacts Build**
+**3. Lambda Requirements for Automatic Articfacts Build**
 
-**Resources Meta Descriptions**
+**4. Resources Meta Descriptions**
 
-**Using Aliases**
+**5. Using Aliases**
 
-**Available Framework Commands**
+**6. Available Framework Commands**
 
-**Basic Deployment Flow**
+**7. Basic Deployment Flow**
 
-**Version history**
+**8. Version history**
