@@ -1,5 +1,3 @@
-## 5 Using Aliases
-
 The deployment framework can work with static and dynamic aliases for referencing deployed resources.
 
 Each alias type usage details are given further in this section.
