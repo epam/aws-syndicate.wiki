@@ -1,3 +1,5 @@
+**[Home](https://github.com/epam/aws-syndicate/wiki/home)**
+
 **[Overview](https://github.com/epam/aws-syndicate/wiki/Overview)**
 
 **[Quick start](https://github.com/epam/aws-syndicate/wiki/Quick-start)**
