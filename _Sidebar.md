@@ -1,15 +1,15 @@
 **Overview **
 
-**Quick start**
+**Quick start **
 
 **Lambda Requirements for Automatic Articfacts Build **
 
-**Resources Meta Descriptions**
+**Resources Meta Descriptions **
 
 **Using Aliases **
 
-**Available Framework Commands**
+**Available Framework Commands **
 
 **Basic Deployment Flow **
 
-**Version history**
+**Version history **
