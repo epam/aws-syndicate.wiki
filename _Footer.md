@@ -1,1 +1,1 @@
-`AWS-Syndicate: Quick Start`
+_AWS-Syndicate: Quick Start_
