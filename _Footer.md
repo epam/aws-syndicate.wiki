@@ -1,1 +1,1 @@
-_AWS-Syndicate: Quick Start_
+ 
