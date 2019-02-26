@@ -4,7 +4,7 @@ The deployment framework can work with static and dynamic aliases for referencin
 
 Each alias type usage details are given further in this section.
 
-### 5.1 Static Aliases................................................................................................................................
+### 5.1 Static Aliases
 
 The static aliases can be used for convenient distinction of infrastructures that are deployed from the same
 meta descriptions but need to have different resource naming in AWS.
