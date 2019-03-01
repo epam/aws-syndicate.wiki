@@ -1,12 +1,18 @@
 ### [1. Overview](https://github.com/epam/aws-syndicate/wiki/1.-Overview) 
 ### [2. Quick start](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start)
-    2.1 Pre-Requisites
-    2.2 Installing the Framework
-        2.3 Deployment Configuration File (sdct.conf)
-            2.3.1 Parameters List
-            2.3.2 Access Setting
-            2.3.3 Configuration Example
-    2.4 Syndicate Operation Files 
+[2.1 Pre-Requisites](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#21-pre-requisites)
+ 
+[2.2 Installing the Framework](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#22-installing-the-framework)
+
+[2.3 Deployment Configuration File (sdct.conf)](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#23-deployment-configuration-file-sdctconf)
+
+[2.3.1 Parameters List](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#231-parameters-list)
+
+  2.3.2 Access Setting
+
+  2.3.3 Configuration Example
+
+2.4 Syndicate Operation Files 
 
 ### [3. Lambda Requirements for Automatic Artifacts Build](https://github.com/epam/aws-syndicate/wiki/3.-Lambda-Requirements-for-Automatic-Articfacts-Build)
     3.1 Python Lambdas
