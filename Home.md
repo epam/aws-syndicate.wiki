@@ -57,6 +57,12 @@
 
 [4.18 EC2 Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#418-EC2-Instance)
 
+[4.19 Batch Compute Environment Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#419-Batch-Compute-Environment-Instance)
+
+[4.20 Batch Job Queue Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#420-Batch-Job-Queue-Instance)
+
+[4.21 Batch Job Definition Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#421-Batch-Job-Definition-Instance)
+
 ### [5. Using Aliases](https://github.com/epam/aws-syndicate/wiki/5.-Using-aliases)
 
 [5.1 Static Aliases](https://github.com/epam/aws-syndicate/wiki/5.-Using-aliases#51-Static-Aliases)
