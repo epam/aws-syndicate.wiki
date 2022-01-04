@@ -5,15 +5,21 @@
  
 [2.2 Installing the Framework](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#22-installing-the-framework)
 
-[2.3 Deployment Configuration File (sdct.conf)](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#23-deployment-configuration-file-sdctconf)
+[2.3 Creating a project](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#23-creating-a-project)
 
-[2.3.1 Parameters List](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#231-parameters-list)
+[2.4 Deployment configuration file](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#24-deployment-configuration-file)
 
-[2.3.2 Parameters List](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#232-access-setting)
+[2.5 Creating the Syndicate config](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#25-creating-the-syndicate-config)
 
-[2.3.3 Configuration Example](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#233-configuration-example)
+[2.6 Creating first lambda](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#26-creating-first-lambda)
 
-[2.4 Syndicate Operation Files](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#24-syndicate-operation-files)
+[2.7 Generating resources meta](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#27-generating-resources-meta)
+
+[2.8 Building a bundle to deploy](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#28-building-a-bundle-to-deploy)
+
+[2.9 Deploying a bundle](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#29-deploying-a-bundle)
+
+[2.10 Cleaning a bundle](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#210-cleaning-a-bundle)
 
 ### [3. Lambda Requirements for Automatic Artifacts Build](https://github.com/epam/aws-syndicate/wiki/3.-Lambda-Requirements-for-Automatic-Articfacts-Build)
 [3.1 Python Lambdas](https://github.com/epam/aws-syndicate/wiki/3.-Lambda-Requirements-for-Automatic-Articfacts-Build#31-Python-Lambdas)
