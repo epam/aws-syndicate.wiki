@@ -33,47 +33,45 @@
 
 [4.2 Dynamo DB table](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#42-Dynamo-DB-table)
 
-[4.3 Dynamo DB stream](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#43-Dynamo-DB-stream)
+[4.3 CloudWatch Event Rule](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#44-CloudWatch-Event-Rule)
 
-[4.4 CloudWatch Event Rule](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#44-CloudWatch-Event-Rule)
+[4.4 S3 Bucket](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#45-S3-Bucket)
 
-[4.5 S3 Bucket](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#45-S3-Bucket)
+[4.5 API Gateway](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#46-API-Gateway)
 
-[4.6 API Gateway](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#46-API-Gateway)
+[4.6 SNS Topic](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#47-SNS-Topic)
 
-[4.7 SNS Topic](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#47-SNS-Topic)
+[4.7 CloudWatch Alarm](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#48-CloudWatch-Alarm)
 
-[4.8 CloudWatch Alarm](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#48-CloudWatch-Alarm)
+[4.8 Kinesis Stream](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#49-Kinesis-Stream)
 
-[4.9 Kinesis Stream](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#49-Kinesis-Stream)
+[4.9 IAM Policy](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#410-IAM-Policy)
 
-[4.10 IAM Policy](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#410-IAM-Policy)
+[4.10 IAM Role](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#411-IAM-Role)
 
-[4.11 IAM Role](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#411-IAM-Role)
+[4.11 Step Functions Activity](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#412-Step-Functions-Activity)
 
-[4.12 Step Functions Activity](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#412-Step-Functions-Activity)
+[4.12 SQS](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#413-SQS)
 
-[4.13 SQS](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#413-SQS)
+[4.13 Step Functions](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#414-Step-Functions)
 
-[4.14 Step Functions](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#414-Step-Functions)
+[4.14 Cognito](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#415-Cognito)
 
-[4.15 Cognito](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#415-Cognito)
+[4.15 SNS Application](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#416-SNS-Application)
 
-[4.16 SNS Application](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#416-SNS-Application)
+[4.16 Elastic Beanstalk](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#417-Elastic-Beanstalk)
 
-[4.17 Elastic Beanstalk](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#417-Elastic-Beanstalk)
+[4.17 EC2 Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#418-EC2-Instance)
 
-[4.18 EC2 Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#418-EC2-Instance)
+[4.18 Batch Compute Environment Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#419-Batch-Compute-Environment-Instance)
 
-[4.19 Batch Compute Environment Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#419-Batch-Compute-Environment-Instance)
+[4.19 Batch Job Queue Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#420-Batch-Job-Queue-Instance)
 
-[4.20 Batch Job Queue Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#420-Batch-Job-Queue-Instance)
+[4.20 Batch Job Definition Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#421-Batch-Job-Definition-Instance)
 
-[4.21 Batch Job Definition Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#421-Batch-Job-Definition-Instance)
+[4.21 DocumentDB Cluster](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#422-documentdb-cluster)
 
-[4.22 DocumentDB Cluster](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#422-documentdb-cluster)
-
-[4.23 DocumentDB Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#423-documentdb-instance)
+[4.22 DocumentDB Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#423-documentdb-instance)
 
 ### [5. Using Aliases](https://github.com/epam/aws-syndicate/wiki/5.-Using-aliases)
 
