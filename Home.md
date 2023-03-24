@@ -73,6 +73,8 @@
 
 [4.22 DocumentDB Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#423-documentdb-instance)
 
+[4.23 Web-Socket API](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#424-web-socket-api)
+
 ### [5. Using Aliases](https://github.com/epam/aws-syndicate/wiki/5.-Using-aliases)
 
 [5.1 Static Aliases](https://github.com/epam/aws-syndicate/wiki/5.-Using-aliases#51-Static-Aliases)
