@@ -75,6 +75,8 @@
 
 [4.23 Web-Socket API](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#424-web-socket-api)
 
+[4.24 EventBridge Scheduler](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#425-eventbridge-scheduler)
+
 ### [5. Using Aliases](https://github.com/epam/aws-syndicate/wiki/5.-Using-aliases)
 
 [5.1 Static Aliases](https://github.com/epam/aws-syndicate/wiki/5.-Using-aliases#51-Static-Aliases)
