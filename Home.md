@@ -1,25 +1,39 @@
 ### [1. Overview](https://github.com/epam/aws-syndicate/wiki/1.-Overview) 
 ### [2. Quick start](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start)
 
-[2.1 Pre-Requisites](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#21-pre-requisites)
- 
-[2.2 Installing the Framework](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#22-installing-the-framework)
+**[2.1 Installing the Framework](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#21-installing-the-framework)**
 
-[2.3 Creating a project](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#23-creating-a-project)
+**[2.2 Usage guide](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#22-usage-guide)**
 
-[2.4 Deployment configuration file](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#24-deployment-configuration-file)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[2.2.1 Creating Project files](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#221-creating-project-files)**
 
-[2.5 Creating the Syndicate config](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#25-creating-the-syndicate-config)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[2.2.2 Creating configuration files for environment](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#222-creating-configuration-files-for-environment)**
 
-[2.6 Creating first lambda](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#26-creating-first-lambda)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[2.2.3 Creating lambda files](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#223-creating-lambda-files)**
 
-[2.7 Generating resources meta](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#27-generating-resources-meta)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[2.2.4 Adding other infrastructure components](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#224-add-other-infrastructure-components)**
 
-[2.8 Building a bundle to deploy](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#28-building-a-bundle-to-deploy)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[2.2.5 Open project in your IDE](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#225-open-project-in-your-ide)**
 
-[2.9 Deploying a bundle](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#29-deploying-a-bundle)
 
-[2.10 Cleaning a bundle](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#210-cleaning-a-bundle)
+**[2.3 Deployment](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#23-deployment)**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[2.3.1 Create an S3 bucket for aws-syndicate artifacts](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#231-create-an-s3-bucket-for-aws-syndicate-artifacts)**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[2.3.2 Build project artifacts](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#232-build-project-artifacts)**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[2.3.3 Deploy project resources to AWS account](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#233-deploy-project-resources-to-aws-account)**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[2.3.4 Update resources](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#234-update-resources)**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[2.3.5 Lambdas invocations metrics](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#235-lambdas-invocations-metrics)**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[2.3.6 Clean up project resources from AWS Account](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#236-clean-up-project-resources-from-aws-account)**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[2.3.7 Observing the environment manipulation history](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#237-observing-the-environment-manipulation-history)**
+
+
+**[2.4 Examples](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#24-examples)**
 
 ### [3. Lambda Requirements for Automatic Artifacts Build](https://github.com/epam/aws-syndicate/wiki/3.-Lambda-Requirements-for-Automatic-Articfacts-Build)
 [3.1 Python Lambdas](https://github.com/epam/aws-syndicate/wiki/3.-Lambda-Requirements-for-Automatic-Articfacts-Build#31-Python-Lambdas)
