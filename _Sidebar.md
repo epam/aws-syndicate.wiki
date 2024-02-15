@@ -1,3 +1,5 @@
+test quick start
+
 **[0. Home](https://github.com/epam/aws-syndicate/wiki/home)**
 
 **[1. Overview](https://github.com/epam/aws-syndicate/wiki/1.-Overview)**
