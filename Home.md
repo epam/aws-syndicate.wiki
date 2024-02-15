@@ -15,7 +15,6 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  **[2.2.5 Open project in your IDE](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#225-open-project-in-your-ide)**
 
-
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[2.3 Deployment](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#23-deployment)**
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  **[2.3.1 Create an S3 bucket for aws-syndicate artifacts](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#231-create-an-s3-bucket-for-aws-syndicate-artifacts)**
@@ -53,6 +52,10 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.5 API Gateway](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#45-api-gateway)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.5.1 API Gateway](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#451-api-gateway)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.5.2 API Gateway Resource Method](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#452-api-gateway-resource-method)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.6 SNS Topic](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#46-sns-topic)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.7 CloudWatch Alarm](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#47-cloudwatch-alarm)
@@ -87,9 +90,17 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.22 DocumentDB Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#422-documentdb-instance)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.23 Web-Socket API](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#423-firehose)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.23 Firehose](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#423-firehose)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.24 EventBridge Scheduler](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#424-web-socket-api)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.24 Web-Socket API](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#424-web-socket-api)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.25 EventBridge](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#425-eventbridge)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.25.1 EventBridge rule](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4251-eventbridge-rule)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.25.2 EventBridge Schedule](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4252-eventbridge-schedule)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.26 DAX Cluster](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#426-dax-cluster)
 
 ### [5. Using Aliases](https://github.com/epam/aws-syndicate/wiki/5.-Using-aliases)
 
