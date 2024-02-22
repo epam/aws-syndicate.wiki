@@ -74,6 +74,10 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.14 Cognito](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#414-cognito)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.14.1 Cognito User Pools](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4141-cognito-user-pools)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.14.2 Amazon Cognito Identity Pools](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4142-amazon-cognito-identity-pools)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.15 SNS Application](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#415-sns-application)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.16 Elastic Beanstalk](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#416-elastic-beanstalk)
