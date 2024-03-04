@@ -119,5 +119,3 @@
 ### [6. Available Framework Commands](https://github.com/epam/aws-syndicate/wiki/6.-Available-Framework-Commands)
 
 ### [7. Basic Deployment Flow](https://github.com/epam/aws-syndicate/wiki/7.-Basic-Deployment-Flow)
-
-### [8. Version History](https://github.com/epam/aws-syndicate/wiki/8.-Version-history)
