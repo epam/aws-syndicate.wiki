@@ -32,7 +32,12 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  **[2.3.7 Observing the environment manipulation history](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#237-observing-the-environment-manipulation-history)**
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[2.4 Examples](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#24-examples)**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[2.4 Export](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#24-export)**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  **[2.4.1 API Gateway OpenAPI specification](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#241-api-gateway-openapi-specification)**
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[2.5 Examples](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#25-examples)**
 
 ### [3. Lambda Requirements for Automatic Artifacts Build](https://github.com/epam/aws-syndicate/wiki/3.-Lambda-Requirements-for-Automatic-Articfacts-Build)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [3.1 Python Lambdas](https://github.com/epam/aws-syndicate/wiki/3.-Lambda-Requirements-for-Automatic-Articfacts-Build#31-Python-Lambdas)
