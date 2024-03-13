@@ -54,11 +54,13 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.5.1 API Gateway](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#451-api-gateway)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.5.2 API Gateway Resource (path)](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#452-api-gateway-resource-path)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.5.2 API Gateway Authorizer](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#452-api-gateway-authorizer)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.5.3 API Gateway Resource Method](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#453-api-gateway-resource-method)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.5.3 API Gateway Resource (path)](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#453-api-gateway-resource-path)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.5.4 Ways to deploy API Gateway to AWS Account with Syndicate](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#454-ways-to-deploy-api-gateway-to-aws-account-with-syndicate)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.5.4 API Gateway Resource Method](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#454-api-gateway-resource-method)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.5.5 Ways to deploy API Gateway to AWS Account with Syndicate](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#455-ways-to-deploy-api-gateway-to-aws-account-with-syndicate)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.6 SNS Topic](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#46-sns-topic)
 
