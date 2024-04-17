@@ -95,6 +95,10 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.17 EC2 Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#417-ec2-instance)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.17.1 EC2 Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4171-ec2-instance)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.17.2 EC2 Launch Template](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4172-ec2-launch-template)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.18 Batch Compute Environment Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#418-batch-compute-environment)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.19 Batch Job Queue Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#419-batch-job-queue)
