@@ -121,6 +121,9 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.26 DAX Cluster](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#426-dax-cluster)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.27 Swagger UI](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#427-swagger-ui)
+
+
 ### [5. Using Aliases](https://github.com/epam/aws-syndicate/wiki/5.-Using-aliases)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [5.1 Static Aliases](https://github.com/epam/aws-syndicate/wiki/5.-Using-aliases#51-Static-Aliases)
