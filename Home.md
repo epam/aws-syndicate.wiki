@@ -5,15 +5,20 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[2.2 Usage guide](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#22-usage-guide)**
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  **[2.2.1 Creating Project files](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#221-creating-project-files)**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;   **[2.2.1 Creating Project files](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#221-creating-project-files)**
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  **[2.2.2 Creating configuration files for environment](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#222-creating-configuration-files-for-environment)**
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  **[2.2.3 Creating lambda files](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#223-creating-lambda-files)**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  **[2.2.3 Extended Prefix Mode](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#223-extended-prefix-mode)**
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  **[2.2.4 Adding other infrastructure components](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#224-add-other-infrastructure-components)**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  **[2.2.4 Creating lambda files](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#224-creating-lambda-files)**
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  **[2.2.5 Open project in your IDE](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#225-open-project-in-your-ide)**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  **[2.2.5 Verbose Mode](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#225-verbose-mode)**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  **[2.2.6 Adding other infrastructure components](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#226-add-other-infrastructure-components)**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  **[2.2.7 Open project in your IDE](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#227-open-project-in-your-ide)**
+
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[2.3 Deployment](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#23-deployment)**
 
