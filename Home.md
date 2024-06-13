@@ -44,12 +44,12 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **[2.5 Examples](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#25-examples)**
 
-### [3. Lambda Requirements for Automatic Artifacts Build](https://github.com/epam/aws-syndicate/wiki/3.-Lambda-Requirements-for-Automatic-Articfacts-Build)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [3.1 Python Lambdas](https://github.com/epam/aws-syndicate/wiki/3.-Lambda-Requirements-for-Automatic-Articfacts-Build#31-Python-Lambdas)
+### [3. Lambda Requirements for Automatic Artifacts Build](https://github.com/epam/aws-syndicate/wiki/3.-Lambda-Requirements-for-Automatic-Artifacts-Build)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [3.1 Python Lambdas](https://github.com/epam/aws-syndicate/wiki/3.-Lambda-Requirements-for-Automatic-Artifacts-Build#31-Python-Lambdas)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [3.2 Java Lambdas](https://github.com/epam/aws-syndicate/wiki/3.-Lambda-Requirements-for-Automatic-Articfacts-Build#32-java-lambdas)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [3.2 Java Lambdas](https://github.com/epam/aws-syndicate/wiki/3.-Lambda-Requirements-for-Automatic-Artifacts-Build#32-java-lambdas)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [3.3 NodeJS Lambdas](https://github.com/epam/aws-syndicate/wiki/3.-Lambda-Requirements-for-Automatic-Articfacts-Build#33-nodejs-lambdas)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [3.3 NodeJS Lambdas](https://github.com/epam/aws-syndicate/wiki/3.-Lambda-Requirements-for-Automatic-Artifacts-Build#33-nodejs-lambdas)
 
 ### [4. Resources Meta Descriptions](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.1 Lambda](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#41-Lambda)
