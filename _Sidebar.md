@@ -4,7 +4,7 @@
 
 **[2. Quick start](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start)**
 
-**[3. Lambda Requirements for Automatic Artifacts Build](https://github.com/epam/aws-syndicate/wiki/3.-Lambda-Requirements-for-Automatic-Articfacts-Build)**
+**[3. Lambda Requirements for Automatic Artifacts Build](https://github.com/epam/aws-syndicate/wiki/3.-Lambda-Requirements-for-Automatic-Artifacts-Build)**
 
 **[4. Resources Meta Descriptions](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions)**
 
