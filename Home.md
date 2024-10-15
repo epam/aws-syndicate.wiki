@@ -50,6 +50,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [3.2 Java Lambdas](https://github.com/epam/aws-syndicate/wiki/3.-Lambda-Requirements-for-Automatic-Artifacts-Build#32-java-lambdas)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [3.3 NodeJS Lambdas](https://github.com/epam/aws-syndicate/wiki/3.-Lambda-Requirements-for-Automatic-Artifacts-Build#33-nodejs-lambdas)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [3.4 .NET Lambdas](https://github.com/epam/aws-syndicate/wiki/3.-Lambda-Requirements-for-Automatic-Artifacts-Build#34-net-lambdas)
 
 ### [4. Resources Meta Descriptions](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.1 Lambda](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#41-Lambda)
