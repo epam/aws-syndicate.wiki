@@ -130,6 +130,17 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.27 Swagger UI](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#427-swagger-ui)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.28 AppSync](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#428-appsync)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.28.1 API](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4281-api)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.28.2 Data source](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4282-data-source)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.28.3 Function](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4283-function)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.28.4 Resolver](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4284-resolver)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.28.5 Authorization](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4285-authorization)
 
 ### [5. Using Aliases](https://github.com/epam/aws-syndicate/wiki/5.-Using-aliases)
 
