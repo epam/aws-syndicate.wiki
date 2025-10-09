@@ -146,7 +146,9 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [5.1 Static Aliases](https://github.com/epam/aws-syndicate/wiki/5.-Using-aliases#51-Static-Aliases)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [5.2 Dynamic Aliases ](https://github.com/epam/aws-syndicate/wiki/5.-Using-aliases#52-Dynamic-Aliases )
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [5.2 Resource Aliases](https://github.com/epam/aws-syndicate/wiki/5.-Using-aliases#52-Resource-Aliases)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [5.3 Dynamic Aliases](https://github.com/epam/aws-syndicate/wiki/5.-Using-aliases#53-Dynamic-Aliases)
 
 ### [6. Available Framework Commands](https://github.com/epam/aws-syndicate/wiki/6.-Available-Framework-Commands)
 
