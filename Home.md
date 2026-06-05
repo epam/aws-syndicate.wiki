@@ -15,7 +15,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  **[2.2.5 Verbose Mode](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#225-verbose-mode)**
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  **[2.2.6 Adding other infrastructure components](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#226-add-other-infrastructure-components)**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  **[2.2.6 Add other infrastructure components](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#226-add-other-infrastructure-components)**
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  **[2.2.7 Open project in your IDE](https://github.com/epam/aws-syndicate/wiki/2.-Quick-start#227-open-project-in-your-ide)**
 
@@ -56,7 +56,7 @@
 ### [4. Resources Meta Descriptions](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.1 Lambda](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#41-Lambda)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.2 Dynamo DB table](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#42-Dynamo-DB-table)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.2 Dynamo DB](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#42-dynamo-db)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.3 CloudWatch Event Rule](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#43-cloudwatch-event-rule)
 
@@ -80,69 +80,69 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.8 CloudWatch Dashboard](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#48-cloudwatch-dashboard)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.9 Kinesis Stream](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#48-kinesis-stream)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.9 Kinesis Stream](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#49-kinesis-stream)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.10 IAM Policy](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#49-iam-policy)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.10 IAM Policy](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#410-iam-policy)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.11 IAM Role](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#410-iam-role)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.11 IAM Role](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#411-iam-role)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.12 Step Functions Activity](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#411-step-functions-activity)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.12 Step Functions Activity](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#412-step-functions-activity)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.13 SQS](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#412-sqs)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.13 SQS](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#413-sqs-queue)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.14 Step Functions](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#413-step-functions)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.14 Step Functions (State Machine)](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#414-step-functions-state-machine)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.15 Cognito](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#414-cognito)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.15 Cognito](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#415-cognito)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.15.1 Cognito User Pools](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4141-cognito-user-pools)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.15.1 Cognito User Pools](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4151-cognito-user-pools)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.15.2 Amazon Cognito Identity Pools](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4142-amazon-cognito-identity-pools)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.15.2 Amazon Cognito Identity Pools](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4152-amazon-cognito-identity-pools)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.16 SNS Application](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#415-sns-application)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.16 SNS Application](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#416-sns-application)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.17 Elastic Beanstalk](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#416-elastic-beanstalk)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.17 Elastic Beanstalk](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#417-elastic-beanstalk)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.18 EC2 Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#417-ec2-instance)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.18 EC2 Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#418-ec2-instance)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.18.1 EC2 Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4171-ec2-instance)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.18.2 EC2 Launch Template](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4172-ec2-launch-template)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.18.2 EC2 Launch Template](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4181-ec2-instance)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.19 Batch Compute Environment Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#418-batch-compute-environment)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.19 Batch Compute Environment Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#419-batch-compute-environment)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.20 Batch Job Queue Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#419-batch-job-queue)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.20 Batch Job Queue Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#420-batch-job-queue)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.21 Batch Job Definition Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#420-batch-job-definition)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.21 Batch Job Definition](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#421-batch-job-definition)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.22 DocumentDB Cluster](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#421-documentdb-cluster)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.22 DocumentDB Cluster](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#422-documentdb-cluster)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.23 DocumentDB Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#422-documentdb-instance)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.23 DocumentDB Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#423-documentdb-instance)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.24 Firehose](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#423-firehose)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.24 Firehose](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#424-firehose)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.25 Web-Socket API](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#424-web-socket-api)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.25 Web-Socket API](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#425-web-socket-api)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.26 EventBridge](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#425-eventbridge)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.26 EventBridge](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#426-eventbridge)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.26.1 EventBridge rule](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4251-eventbridge-rule)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.26.1 EventBridge rule](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4261-eventbridge-rule)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.26.2 EventBridge Schedule](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4252-eventbridge-schedule)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.26.2 EventBridge Schedule](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4262-eventbridge-schedule)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.27 DAX Cluster](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#426-dax-cluster)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.27 DAX Cluster](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#427-dax-cluster)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.28 Swagger UI](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#427-swagger-ui)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.28 Swagger UI](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#428-swagger-ui)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.29 AppSync](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#428-appsync)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.29 AppSync](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#429-appsync)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.29.1 API](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4281-api)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.29.1 API](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4291-api)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.29.2 Data source](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4282-data-source)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.29.2 Data source](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4292-data-source)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.29.3 Function](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4283-function)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.29.3 Function](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4293-function)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.29.4 Resolver](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4284-resolver)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.29.4 Resolver](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4294-resolver)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.29.5 Authorization](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4285-authorization)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.29.5 Authorization](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4295-authorization)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.30 RDS](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#430-rds)
 
