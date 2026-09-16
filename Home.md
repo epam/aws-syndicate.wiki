@@ -106,9 +106,9 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.18 EC2 Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#418-ec2-instance)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.18.1 EC2 Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4171-ec2-instance)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.18.1 EC2 Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4181-ec2-instance)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.18.2 EC2 Launch Template](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4181-ec2-instance)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.18.2 EC2 Launch Template](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#4182-ec2-launch-template)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [4.19 Batch Compute Environment Instance](https://github.com/epam/aws-syndicate/wiki/4.-Resources-Meta-Descriptions#419-batch-compute-environment)
 
